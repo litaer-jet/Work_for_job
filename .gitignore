@@ -1,0 +1,34 @@
+# Track notes and selected project/practice files only.
+/*
+!/notes/
+!/practice/
+!/projects/
+!/.gitignore
+
+# Exclude generated C/C++ build output and binaries.
+**/build/
+**/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+build.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+
+# Exclude temporary and Python cache files.
+*.tmp
+*.log
+*~
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
